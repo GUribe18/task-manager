@@ -14,6 +14,6 @@ A professional, dark-mode optimised Task Manager built with Next.js App Router, 
 * **Interactions:** Hover states reveal action buttons on cards to keep the UI clean, with distinct visual states for completed items.
 
 ## AI Usage Log
-* **Scaffolding & Architecture:** Used Gemini to help refactor the component architecture to clearly define the Server/Client boundary and "lift state up" from individual components into a centralised `TaskBoard.js`.
-* **Commenting & Explanations:** Wrote initial plain-English comments for my functions, then asked Gemini to review them against React best practices to ensure they correctly explained concepts like immutability (`.map`, `.filter`) and the `typeof window` lazy initialization guard.
-* **Tailwind Design:** Asked Gemini for standard Dark Mode Tailwind colour palettes (`slate` vs `zinc`), which I then adapted into a two-column CSS grid layout for the final UI.
+* **Scaffolding, Architecture & Debugging:** Used Gemini to help refactor the component architecture to clearly define the Server/Client boundary and "lift state up" from individual components into a centralized `TaskBoard.js`. It also assisted in debugging a missing-bracket syntax error and a CSS `z-index` stacking issue that caused layout overlap on mobile screens.
+* **Commenting & React Concepts:** I wrote initial plain-English comments for my functions, then asked Gemini to review them against React best practices. This ensured my documentation accurately explained *why* the code works, covering core concepts like immutability (`.map`, `.filter`), the `typeof window` lazy initialization guard for SSR, and the necessity of `e.preventDefault()` in forms.
+* **Tailwind Design & Layout:** Asked Gemini for standard Dark Mode Tailwind color palettes (`slate` vs `zinc`). I then combined those suggestions with Gemini's CSS Grid advice to upgrade from a standard list to a responsive, two-column layout (`grid-cols-1 lg:grid-cols-[320px_1fr]`).
