@@ -31,19 +31,19 @@ export default function AddTaskForm({ onAdd }) {
 
   return (
     // Form submission handles both button clicks and pressing 'Enter' automatically (Accessibility best practice)
-    <form onSubmit={handleSubmit} className="flex gap-2 mb-6">
+    <form onSubmit={handleSubmit} className="flex flex-col gap-3">
       <input 
         type="text"
         // CONTROLLED INPUT: The UI element value is completely bound to our React state loop.
         value={title} 
         // EVENT LISTENER: Syncs the user's keystrokes directly back into state in real-time.
         onChange={(e) => setTitle(e.target.value)}
-        placeholder="Add a new task..." 
-        className="flex-1 px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 text-gray-800"
+        placeholder="What needs to be done?" 
+        className="w-full px-4 py-3 bg-slate-950 border border-slate-800 rounded-xl focus:outline-none focus:ring-2 focus:ring-violet-500 focus:border-transparent text-slate-100 placeholder-slate-600 transition-all"
       />
       <button 
         type="submit"
-        className="px-4 py-2 bg-blue-600 text-white font-medium rounded-lg hover:bg-blue-700 transition-colors"
+        className="w-full px-4 py-3 bg-violet-600 text-white font-semibold rounded-xl hover:bg-violet-500 active:scale-[0.98] transition-all shadow-lg shadow-violet-500/20"
       >
         Add Task
       </button>
